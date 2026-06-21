@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسک چی - </title>
+     <link rel="stylesheet" href="Css/bootstrap.min.css"> 
+    <link rel="stylesheet" href="Css/animate.min.css">
+    <link rel="stylesheet" href="Css/datepicker.css">
+    <link rel="stylesheet" href="Css/customcss.css"> 
+    <link rel="stylesheet" href="Css/fontawesome.css">
+    <link rel="stylesheet" href="Css/solid.css">
+    <link rel="stylesheet" href="Css/brands.css">
+    <link rel="stylesheet" href="Css/style.css">
+    <link id="ltr-css" rel="stylesheet" href="">
+    <link rel="stylesheet" href="Css/dark.css">
+    <link rel="stylesheet" href="Css/Responsive.css">
+    <link rel="stylesheet" href="Css/Responsive-ltr.css">
+    <link rel="stylesheet" href="Css/responsiveDashboard.css"> 
+
+
+
+</head>
+<body>
+<!-- Modal -->
+<div id="logout-modal" class="modal fade" role="dialog" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false"  aria-labelledby="List-functions" aria-hidden="true" >
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title">هشدار</h4>
+            </div>
+            <div class="modal-body">
+                <p class="text-muted">آیا از خروج مطمئن هستید؟</p>
+            </div>
+            <div class="modal-footer">
+                <a href="login.html" type="button" class="btn btn-danger px-4">خروج</a>
+                <button type="button" class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">بازگشت</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="List-functions" class="modal" role="dialog"   aria-labelledby="List-functions" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable" >
+        <div class="modal-content">
+            <div class="modal-header">
+            </div>
+            <div class="modal-body">
+                <div class="table-responsive mb-3">
+                    <div class="d-flex justify-content-end">
+                        <div class="table-filter d-flex align-items-center">
+                            <label for="search" class="form-label">جستجو:</label>
+                            <input type="search" id="search" class="form-control me-2" >
+                        </div>
+                    </div>
+                    <table class="table table-hover mt-4">
+                        <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>شرح کاربر</th>
+                            <th>پرسنل</th>
+                            <th>پروژه</th>
+                            <th>زمان انجام</th>
+                            <th>وضعیت</th>
+                            <th></th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>1365</td>
+                            <td></td>
+                            <td>خانم احمدی</td>
+                            <td>تسک چی</td>
+                            <td>
+                                        <span class="badge badge-secondary">
+                                            1401/05/23 18:27
+                                        </span>
+                            </td>
+                            <td>
+                                <div>
+                                    <span class="badge badge-success">در حال انجام</span>
+                                </div>
+                                <div>
+                                    مجموع:
+                                    <span class="badge badge-info ">:</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>1362</td>
+                            <td></td>
+                            <td>خانم احمدی</td>
+                            <td>تسک چی</td>
+                            <td>
+                                        <span class="badge badge-secondary">
+                                            1401/05/23 18:27
+                                        </span>
+                            </td>
+                            <td>
+                                <div>
+                                    <span class="badge badge-warning">انجام شده</span>
+                                </div>
+                                <div>
+                                    مجموع:
+                                    <span class="badge badge-info ">:</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>1325</td>
+                            <td></td>
+                            <td>خانم احمدی</td>
+                            <td>تسک چی</td>
+                            <td>
+                                        <span class="badge badge-secondary">
+                                            1401/05/23 18:27
+                                        </span>
+                            </td>
+                            <td>
+                                <div>
+                                    <span class="badge badge-warning">انجام شده</span>
+                                </div>
+                                <div>
+                                    مجموع:
+                                    <span class="badge badge-info ">:</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>1325</td>
+                            <td></td>
+                            <td>خانم احمدی</td>
+                            <td>تسک چی</td>
+                            <td>
+                                        <span class="badge badge-secondary">
+                                            1401/05/23 18:27
+                                        </span>
+                            </td>
+                            <td>
+                                <div>
+                                    <span class="badge badge-warning">انجام شده</span>
+                                </div>
+                                <div>
+                                    مجموع:
+                                    <span class="badge badge-info ">:</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>1325</td>
+                            <td></td>
+                            <td>خانم احمدی</td>
+                            <td>تسک چی</td>
+                            <td>
+                                        <span class="badge badge-secondary">
+                                            1401/05/23 18:27
+                                        </span>
+                            </td>
+                            <td>
+                                <div>
+                                    <span class="badge badge-warning">انجام شده</span>
+                                </div>
+                                <div>
+                                    مجموع:
+                                    <span class="badge badge-info ">:</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>1325</td>
+                            <td></td>
+                            <td>خانم احمدی</td>
+                            <td>تسک چی</td>
+                            <td>
+                                        <span class="badge badge-secondary">
+                                            1401/05/23 18:27
+                                        </span>
+                            </td>
+                            <td>
+                                <div>
+                                    <span class="badge badge-warning">انجام شده</span>
+                                </div>
+                                <div>
+                                    مجموع:
+                                    <span class="badge badge-info ">:</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>1325</td>
+                            <td></td>
+                            <td>خانم احمدی</td>
+                            <td>تسک چی</td>
+                            <td>
+                                        <span class="badge badge-secondary">
+                                            1401/05/23 18:27
+                                        </span>
+                            </td>
+                            <td>
+                                <div>
+                                    <span class="badge badge-warning">انجام شده</span>
+                                </div>
+                                <div>
+                                    مجموع:
+                                    <span class="badge badge-info ">:</span>
+                                </div>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">بازگشت</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="Finalize-task" class="modal" role="dialog"     aria-labelledby="List-functions" aria-hidden="true"  >
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title fw-bolder">توجه</h4>
+            </div>
+            <div class="modal-body">
+                <p>آیا این تسک نهایی شود؟</p>
+                <p>تسک هایی که نهایی شوند مجددا قابل انجام نمی باشد.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary">نهایی شود</button>
+                <button type="button" class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">بازگشت</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="end-task" class="modal" role="dialog" aria-labelledby="List-functions" aria-hidden="true"  >
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h6 class="modal-title fw-light">پایان تسک</h6>
+            </div>
+            <div class="modal-body">
+                <div>
+                    <label class="col-form-label text-dark fw-bold pt-0">
+                        توضیحات -->
+                        طراحی مودال
+                    </label>
+                    <textarea class="form-control"></textarea>
+                </div>
+
+            </div>
+            <div class="modal-footer mt-3">
+                <button type="button" class="btn btn-primary">پایان تسک</button>
+                <button type="button" class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">بازگشت</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!--end of modal-->
+
+<header class="col-12 col-xl-10 col-lg-9 col-md-8 top-header me-auto bg-white shadow-sm py-2 py-md-3" >
+    <div class="container-fluid">
+        <div class="row justify-content-between ">
+            <div class="col-2 col d-md-none d-flex align-items-center justify-content-center">
+                <button class="hamburger-button" type="button">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="col-7 col-md-7 col-lg-4 d-flex align-items-center ">
+                <form  action="">
+                    <div class="input-group d-flex align-items-center">
+                        <label for="company-selection" class="form-label ms-2 fw-bold text-dark mb-0 ">شرکت جاری</label>
+                        <select class="form-control rounded" name="company-selection" id="company-selection">
+                            <option value="">...</option>
+                            <option value="0">ثبت شرکت جدید</option>
+                            <option value="1">شخصی عباس کاشی</option>
+                        </select>
+                    </div>
+                </form>
+            </div>
+            <div class="col-3 col-md-5 col-lg-6">
+                <ul class="navbar-nav flex-row justify-content-end ">
+                    <li class="nav-item d-none d-md-block">
+                        <a class="nav-link  rounded px-2 px-md-3 font-weight-bold " role="button" id="btn-newTask" href="input file.html">
+                            تسک جدید
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link rounded px-2 px-md-3 me-3 font-weight-bold " href="#logout-modal" data-bs-toggle="modal"  id="btn-exit">
+                            خروج
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!--باکس تنظیمات قالب-->
+<div class="box-setting">
+    <div class="d-flex align-items-center gap-3">
+        <div>
+            <button class="btn setting-btn ">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+            </button>
+        </div>
+        <div class="bg-white shadow rounded p-2 d-flex flex-column gap-3">
+                <div>
+                    <h6 class="mb-3 fw-bold">تغییر direction </h6>
+
+
+
+                    <div id="dir-switch" class="switch-dir">
+                        <div class="thumb">🌐</div>
+           
+                    </div> 
+                </div>
+               
+           
+            
+            <div class="dark-Mode">
+                <h6 class="mb-3 fw-bold">تغییر حالت دارک</h6>
+                <div class="form-check form-switch switch-theme-mode  p-0">
+                    <label id="switch" class="form-check-label  switch position-relative d-inline-block  rounded" for="nightModeSwitch">
+                        <input type="checkbox" id="nightModeSwitch" class="">
+                        <span class="slider "></span>
+                    </label>
+                </div>
+            </div>
+            <div class="box-theme">
+                <h6 class="mb-3 fw-bold">تغییر تم قالب</h6>
+                <ul class="list-color list-unstyled d-flex flex-wrap align-items-center gap-2">
+                    <li>
+                        <button role="button" class="btn btn-color" data-color="#24695C33" value="#24695c"></button>
+                    </li>
+                    <li>
+                        <button role="button" class="btn btn-color" data-color="#7c282845" value="#8B0000FF"></button>
+                    </li>
+                    <li>
+                        <button role="button" class="btn btn-color" data-color="#2d698733" value="#2d6987"></button>
+                    </li>
+                    <li>
+                        <button role="button" class="btn btn-color" data-color="#181c3247" value="#181c32"></button>
+                    </li>
+                    <li>
+                        <button role="button" class="btn btn-color" data-color="#6610f22b" value="#9c6ce9"></button>
+                    </li>
+                    <li>
+                        <button role="button" class="btn btn-color" data-color="#ff7f5038" value="#FF7F50FF"></button>
+                    </li>
+                    <li>
+                        <button role="button" class="btn btn-color" data-color="#f75f9630" value="#f75f96"></button>
+                    </li>
+
+                    <li>
+                        <button role="button" class="btn btn-color " data-color="#28eded21" value="#28eded"></button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+
+    </div>
+
+</div>
+
+<!--محتوای اصلی-->
+<div class="container-fluid">
+    <div class="row">
+        <nav id="sidebarMenu" class="col-xl-2 col-lg-3 col-md-4 bg-white sidebar">
+            <button type="button" class="closed d-block d-md-none mt-2 ms-2">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="sidebar-user border-bottom ">
+                <div class=" box-user-profile">
+                    <div id="edit-profile" class="d-flex justify-content-center  align-items-center mt-3 setting-list">
+                        <a href="#">
+                            <i class="fa-solid fa-gear"></i>
+                        </a>
+                    </div>
+                    <a href="#" class="user-profile">
+                        <img src="images/profile.png" alt="profile">
+                    </a>
+                    <a href="#" id="user-name">
+                        <h6>
+                            خانم احمدی
+                        </h6>
+                    </a>
+                    <span id="user-number">09139096707</span>
+                </div>
+                <div class=" work-hours">
+                    <ul>
+                        <li title="کارکرد ماه جاری">
+                            <span>00:00</span>
+                            <p>ساعت</p>
+                        </li>
+                        <li title="کارکرد هفته جاری">
+                            <span>00:00</span>
+                            <p>ساعت</p>
+                        </li>
+                        <li title="کارکرد امروز">
+                            <span>00:00</span>
+                            <p>ساعت</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div id="sidebar-menu" class="d-flex flex-column justify-content-between pb-4" >
+                <ul class="nav-bar list-unstyled font-weight-bold mx-2 " id="accordion-menu">
+                    <li class="nav-item current">
+                        <a class="nav-link active " href="index.html"  >
+                            نمای اصلی
+                        </a>
+                    </li>
+                     <li class="nav-item ">
+                        <a class="nav-link  " href="dashboard.html"  >
+                            داشبورد 1
+                        </a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link  " href="dashboardnew.html"  >
+                         داشبورد 2
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link accordion-button" role="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                            اطلاعات اولیه
+                            <i class="fa-solid fa-angle-left"></i>
+                        </a>
+                        <ul id="collapseOne" class="list-collapse list-unstyled font-weight-normal pb-1 small collapse" data-bs-parent="#accordion-menu">
+                            <li><a href="edit-company.html">شرکت های من</a></li>
+                            <li><a href="edit-project.html" >پروژه های من</a></li>
+                            <li><a href="Groups.html" >گروه های من</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link accordion-button collapsed" role="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            تسک ها
+                            <i class="fa-solid fa-angle-left"></i>
+                        </a>
+                        <ul id="collapseTwo"  class="list-collapse list-unstyled font-weight-normal pb-1 small collapse" data-bs-parent="#accordion-menu">
+                            <li><a href="index.html">تسک های شرکت</a></li>
+                            <li><a href="#">تسک های شرکت - روزانه</a></li>
+                            <li><a href="#">کارکردها</a></li>
+                            <li><a href="time-line2.html">کارکردها - تایم لاین</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link accordion-button collapsed" role="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            گزارشات
+                            <i class="fa-solid fa-angle-left"></i>
+                        </a>
+                        <ul id="collapseThree" class="list-collapse list-unstyled font-weight-normal pb-1 small collapse" data-bs-parent="#accordion-menu" >
+                            <li><a  href="functions.html" >مجموع کارکرد</a></li>
+                            <li><a href="edit-project.html"  >پروژه ها</a></li>
+                            <li><a href="#" >ماهانه پروژه ها</a></li>
+                            <li><a href="#">پرسنل</a></li>
+                            <li><a href="#" >ماهانه پرسنل</a></li>
+                            <li><a href="#" >تسک ها</a></li>
+                            <li><a href="Forecast time.html">زمان پیش بینی</a></li>
+                        </ul>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link accordion-button collapsed" role="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            تنظیمات
+                            <i class="fa-solid fa-angle-left"></i>
+                        </a>
+                        <ul id="collapseFour" class="list-collapse list-unstyled font-weight-normal pb-1 small collapse" data-bs-parent="#accordion-menu" >
+                            <li><a  href="User-access.html">دسترسی کاربران</a></li>
+                            <li><a href="chatroom.html">صفحه چت </a></li>
+                            <li><a href="Ideas.html">ایده ها</a></li>
+                            <li><a href="Account.html">حساب کاربری</a></li>
+                             <li><a href="loginwithcode.html">صفحه ورود</a></li>
+                            
+                        </ul>
+                    </li>
+                </ul>
+                <div class="text-center">
+                    <!-- <button type="reset" class="btn border">بستن</button> -->
+                </div>
+            </div>
+        </nav>
+        <main class="col-xl-10 col-lg-9 col-md-8 me-auto py-4 py-md-5 mt-5">
+            <div class="container-fluid">
+                <section id="timeline">
+                    <div class="row table-timeline">
+                        <div class="col-12 col-xl-6 mb-3">
+                            <div class="card ">
+                                <div class="card-header">
+                                    <div class="d-flex justify-content-between ">
+                                        <div>
+                                            <h5>جدول زمانی قیمت</h5>
+                                            <p class="text-secondary">کاربر سالانه 26.65 هزار</p>
+                                        </div>
+                                        <div class="d-flex justify-content-center  align-items-center setting-list">
+                                            <a href="#">
+                                                <i class="fa-solid fa-gear"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <div class="timeline my-3">
+                                        <div class="box-tomorrow">
+                                            <p>دیروز</p>
+                                        </div>
+                                        <div class="timeline-body ">
+                                            <div class="content">
+                                                <h6>
+                                                    <span>11:23</span>
+                                                    - خانم احمدی - تسک چی
+                                                </h6>
+                                                <h5>
+                                                    شروع طراحی صفحات
+                                                    <i class="fa-solid fa-circle "></i>
+                                                </h5>
+                                            </div>
+                                            <div class="content">
+                                                <h6>
+                                                    <span>16:52</span>
+                                                    - خانم احمدی - تسک چی
+                                                </h6>
+                                                <h5>
+                                                    شروع طراحی صفحات
+                                                    <i class="fa-solid fa-circle "></i>
+                                                </h5>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <div class="d-flex justify-content-between ">
+                                        <div>
+                                            <h5>جدول زمانی فعالیت</h5>
+                                            <p class="text-secondary">کاربر سالانه 26.65 هزار</p>
+                                        </div>
+                                        <div class="d-flex justify-content-center  align-items-center setting-list">
+                                            <a href="#">
+                                                <i class="fa-solid fa-gear"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-body ">
+                                    <div class="timeline my-3">
+                                        <div class="box-tomorrow">
+                                            <p>امروز</p>
+                                        </div>
+                                        <div class="timeline-body ">
+                                            <div class="content">
+                                                <h6>
+                                                    <span>11:23</span>
+                                                    - خانم احمدی - تسک چی
+                                                </h6>
+                                                <h5>
+                                                    شروع طراحی صفحات
+                                                    <i class="fa-solid fa-circle "></i>
+                                                </h5>
+                                            </div>
+                                            <div class="content">
+                                                <h6>
+                                                    <span>16:52</span>
+                                                    - خانم احمدی - تسک چی
+                                                </h6>
+                                                <h5>
+                                                    شروع طراحی صفحات
+                                                    <i class="fa-solid fa-circle "></i>
+                                                </h5>
+                                            </div>
+                                            <div class="content">
+                                                <h6>
+                                                    <span>16:52</span>
+                                                    - خانم احمدی - تسک چی
+                                                </h6>
+                                                <h5>
+                                                    Responsive
+                                                    <i class="fa-solid fa-circle "></i>
+                                                </h5>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+</div>
+<footer class="d-md-none">
+    <div class="footer-mobile">
+        <ul class="navigation-mobile  w-100 d-flex align-items-center justify-content-around">
+            <li>
+                <a href="">
+                    <i class="fa-solid fa-plus"></i>
+                    <span class="d-inline-block mt-2 font12 " >تسک جدید</span>
+                </a>
+            </li>
+            <li>
+                <a href="" class="icon-dashboard">
+                    <i class="fa-solid fa-home"></i>
+                    <span class="d-inline-block mt-2 font12">داشبورد</span>
+                </a>
+            </li>
+            <li >
+                <a href="">
+                    <i class="fa-solid fa-plus"></i>
+                    <span class="d-inline-block mt-2 font12" >تسک جدید</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</footer>
+
+<script src="myScript/jquery-3.6.0.min.js"></script>
+<script src="myScript/bootstrap.bundle.min.js"></script>
+<script src="myScript/js.js"></script>
+
+</body>
+</html>
